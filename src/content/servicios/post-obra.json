@@ -1,0 +1,15 @@
+{
+  "title": "Limpieza Post-Obra",
+  "description": "Eliminamos polvo, escombros y residuos de construcción. Tu espacio renovado, listo para habitar.",
+  "icon": "🔨",
+  "frequency": "unica",
+  "includes": [
+    "Retiro de polvo y escombros finos",
+    "Limpieza profunda de pisos y azulejos",
+    "Remoción de restos de pintura y cemento",
+    "Limpieza de vidrios y marcos",
+    "Desinfección general del espacio",
+    "Pulido de superficies"
+  ],
+  "duration": "6-10 horas"
+}

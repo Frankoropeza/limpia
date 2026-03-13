@@ -1,0 +1,129 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroSection from '../components/HeroSection.astro';
+import ServiceCard from '../components/ServiceCard.astro';
+import TestimonialCard from '../components/TestimonialCard.astro';
+import { getCollection } from 'astro:content';
+
+const servicios = await getCollection('servicios');
+const testimonios = await getCollection('testimonios');
+---
+
+<BaseLayout
+  title="Limpia - Servicios de Limpieza Profesional"
+  description="Servicios de limpieza profesional para hogares y empresas en México. Personal capacitado, productos ecológicos y resultados garantizados. Cotiza gratis hoy."
+>
+  <HeroSection />
+
+  <!-- Servicios -->
+  <section id="servicios" class="py-16 md:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-primary font-semibold text-sm uppercase tracking-wider">Nuestros servicios</span>
+        <h2 class="mt-2 text-3xl md:text-4xl font-extrabold text-gray-900">
+          Soluciones de limpieza para cada necesidad
+        </h2>
+        <p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">
+          Desde la limpieza de tu hogar hasta la desinfección de espacios comerciales, tenemos el servicio perfecto para ti.
+        </p>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {servicios.map((servicio) => (
+          <ServiceCard {...servicio.data} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section id="testimonios" class="py-16 md:py-20 bg-accent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-primary font-semibold text-sm uppercase tracking-wider">Testimonios</span>
+        <h2 class="mt-2 text-3xl md:text-4xl font-extrabold text-gray-900">
+          Lo que dicen nuestros clientes
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {testimonios.map((testimonio) => (
+          <TestimonialCard {...testimonio.data} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Por qué elegirnos -->
+  <section class="py-16 md:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <span class="text-primary font-semibold text-sm uppercase tracking-wider">Nuestras ventajas</span>
+        <h2 class="mt-2 text-3xl md:text-4xl font-extrabold text-gray-900">
+          ¿Por qué elegirnos?
+        </h2>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="text-center p-6">
+          <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Personal capacitado</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            Nuestro equipo recibe capacitación continua en técnicas de limpieza profesional, uso seguro de productos y atención al cliente.
+          </p>
+        </div>
+        <div class="text-center p-6">
+          <div class="w-16 h-16 bg-secondary/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Productos ecológicos</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            Usamos productos biodegradables y amigables con el medio ambiente. Seguros para tu familia, mascotas y el planeta.
+          </p>
+        </div>
+        <div class="text-center p-6">
+          <div class="w-16 h-16 bg-primary/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
+            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-gray-900 mb-2">Garantía de satisfacción</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">
+            Si no quedas 100% satisfecho, regresamos a limpiar sin costo adicional. Tu tranquilidad es nuestra prioridad.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto CTA -->
+  <section id="contacto" class="py-16 md:py-20 bg-primary">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4">
+        ¿Listo para un espacio impecable?
+      </h2>
+      <p class="text-primary-100 text-lg mb-8 text-white/80">
+        Contáctanos hoy para una cotización gratuita y sin compromiso. Respondemos en menos de 2 horas.
+      </p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a
+          href="https://wa.me/525512345678?text=Hola%2C%20quiero%20cotizar%20un%20servicio%20de%20limpieza"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center bg-white text-primary px-8 py-3.5 rounded-xl font-bold text-lg hover:bg-gray-50 transition-colors"
+        >
+          WhatsApp
+        </a>
+        <a
+          href="tel:+525512345678"
+          class="inline-flex items-center justify-center border-2 border-white text-white px-8 py-3.5 rounded-xl font-bold text-lg hover:bg-white/10 transition-colors"
+        >
+          Llamar ahora
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,25 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const tips = await getCollection('tips', ({ data }) => !data.draft);
+  return tips.map((tip) => ({
+    params: { slug: tip.slug },
+    props: { tip },
+  }));
+}
+
+const { tip } = Astro.props;
+const { Content } = await tip.render();
+---
+
+<ArticleLayout
+  title={tip.data.title}
+  description={tip.data.description}
+  pubDate={tip.data.pubDate}
+  category={tip.data.category}
+  tags={tip.data.tags}
+>
+  <Content />
+</ArticleLayout>

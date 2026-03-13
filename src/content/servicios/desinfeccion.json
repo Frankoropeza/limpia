@@ -1,0 +1,16 @@
+{
+  "title": "Desinfección de Espacios",
+  "description": "Sanitización profesional con productos certificados. Elimina virus, bacterias y hongos de cualquier espacio.",
+  "icon": "🦠",
+  "price": 1500,
+  "frequency": "mensual",
+  "includes": [
+    "Nebulización con desinfectante certificado",
+    "Sanitización de superficies de alto contacto",
+    "Tratamiento antibacterial de baños",
+    "Desinfección de aires acondicionados",
+    "Certificado de sanitización",
+    "Productos biodegradables y seguros"
+  ],
+  "duration": "1-2 horas"
+}

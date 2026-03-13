@@ -1,0 +1,16 @@
+{
+  "title": "Limpieza de Hogar",
+  "description": "Limpieza profunda de tu casa, incluyendo recámaras, baños, cocina y áreas comunes. Dejamos tu hogar impecable.",
+  "icon": "🏠",
+  "price": 1200,
+  "frequency": "semanal",
+  "includes": [
+    "Aspirado y trapeado de pisos",
+    "Limpieza de baños completa",
+    "Cocina: estufa, superficies y fregadero",
+    "Sacudido de muebles y repisas",
+    "Tendido de camas",
+    "Vaciado de botes de basura"
+  ],
+  "duration": "3-5 horas"
+}

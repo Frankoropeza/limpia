@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Escoba -->
+  <rect x="30" y="8" width="4" height="30" rx="2" fill="#0EA5E9"/>
+  <path d="M22 38 C22 34 42 34 42 38 L40 54 C40 56 24 56 24 54 Z" fill="#0EA5E9"/>
+  <line x1="26" y1="40" x2="27" y2="52" stroke="#F0F9FF" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="32" y1="39" x2="32" y2="53" stroke="#F0F9FF" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="38" y1="40" x2="37" y2="52" stroke="#F0F9FF" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Chispas -->
+  <path d="M48 12 L50 8 L52 12 L56 14 L52 16 L50 20 L48 16 L44 14 Z" fill="#22C55E"/>
+  <path d="M12 20 L13 17 L14 20 L17 21 L14 22 L13 25 L12 22 L9 21 Z" fill="#22C55E"/>
+  <circle cx="52" cy="28" r="2" fill="#22C55E"/>
+</svg>

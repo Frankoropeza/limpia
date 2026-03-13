@@ -1,0 +1,16 @@
+{
+  "title": "Limpieza de Oficinas",
+  "description": "Servicio profesional para espacios de trabajo. Mantenemos tu oficina limpia y productiva para tu equipo.",
+  "icon": "🏢",
+  "price": 2500,
+  "frequency": "semanal",
+  "includes": [
+    "Limpieza de escritorios y estaciones de trabajo",
+    "Desinfección de superficies de alto contacto",
+    "Aspirado de alfombras y pisos",
+    "Limpieza de baños y áreas comunes",
+    "Vaciado de basura y reciclaje",
+    "Limpieza de vidrios interiores"
+  ],
+  "duration": "2-4 horas"
+}

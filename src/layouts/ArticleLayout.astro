@@ -1,0 +1,63 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  pubDate: Date;
+  category: string;
+  tags: string[];
+}
+
+const { title, description, pubDate, category, tags } = Astro.props;
+
+const formattedDate = pubDate.toLocaleDateString('es-MX', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+});
+
+const categoryLabels: Record<string, string> = {
+  hogar: 'Hogar',
+  oficina: 'Oficina',
+  cocina: 'Cocina',
+  baño: 'Baño',
+  exterior: 'Exterior',
+};
+---
+
+<BaseLayout title={title} description={description} type="article">
+  <article class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
+    <header class="mb-8">
+      <div class="flex items-center gap-3 mb-4">
+        <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-semibold">
+          {categoryLabels[category] || category}
+        </span>
+        <time datetime={pubDate.toISOString()} class="text-sm text-gray-400">
+          {formattedDate}
+        </time>
+      </div>
+      <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 leading-tight">
+        {title}
+      </h1>
+      <p class="mt-4 text-lg text-gray-500">{description}</p>
+      {tags.length > 0 && (
+        <div class="flex flex-wrap gap-2 mt-4">
+          {tags.map((tag) => (
+            <span class="text-xs bg-gray-100 text-gray-500 px-2.5 py-1 rounded-full">
+              #{tag}
+            </span>
+          ))}
+        </div>
+      )}
+    </header>
+
+    <div class="prose prose-lg prose-gray max-w-none prose-headings:text-gray-900 prose-a:text-primary prose-a:no-underline hover:prose-a:underline">
+      <slot />
+    </div>
+
+    <footer class="mt-12 pt-8 border-t border-gray-100">
+      <a href="/tips" class="text-primary font-semibold hover:underline">&larr; Volver a Tips de Limpieza</a>
+    </footer>
+  </article>
+</BaseLayout>

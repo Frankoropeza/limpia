@@ -1,0 +1,16 @@
+{
+  "title": "Limpieza de Vidrios",
+  "description": "Vidrios cristalinos en ventanas, puertas y fachadas. Servicio para casas y edificios comerciales.",
+  "icon": "🪟",
+  "price": 600,
+  "frequency": "mensual",
+  "includes": [
+    "Limpieza de vidrios interiores y exteriores",
+    "Limpieza de marcos y rieles",
+    "Remoción de sarro y manchas de agua",
+    "Aplicación de repelente de agua",
+    "Limpieza de mosquiteros",
+    "Pulido final sin marcas"
+  ],
+  "duration": "2-4 horas"
+}

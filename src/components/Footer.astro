@@ -1,0 +1,51 @@
+---
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="bg-gray-900 text-gray-300">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- Marca -->
+      <div>
+        <a href="/" class="text-white font-extrabold text-2xl">&#10024; LIMPIA</a>
+        <p class="mt-3 text-sm leading-relaxed">
+          Servicios de limpieza profesional para hogares y empresas en México.
+          Tu espacio limpio, tu mente tranquila.
+        </p>
+      </div>
+
+      <!-- Servicios -->
+      <div>
+        <h3 class="text-white font-semibold mb-3">Servicios</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="/#servicios" class="hover:text-primary transition-colors">Limpieza de Hogar</a></li>
+          <li><a href="/#servicios" class="hover:text-primary transition-colors">Limpieza de Oficinas</a></li>
+          <li><a href="/#servicios" class="hover:text-primary transition-colors">Limpieza Post-Obra</a></li>
+          <li><a href="/#servicios" class="hover:text-primary transition-colors">Desinfección</a></li>
+        </ul>
+      </div>
+
+      <!-- Contacto -->
+      <div>
+        <h3 class="text-white font-semibold mb-3">Contacto</h3>
+        <ul class="space-y-2 text-sm">
+          <li>
+            <a href="tel:+525512345678" class="hover:text-primary transition-colors">
+              55 1234 5678
+            </a>
+          </li>
+          <li>
+            <a href="mailto:hola@limpia.com.mx" class="hover:text-primary transition-colors">
+              hola@limpia.com.mx
+            </a>
+          </li>
+          <li>Ciudad de México, México</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-700 mt-8 pt-8 text-center text-sm">
+      <p>&copy; {currentYear} Limpia. Todos los derechos reservados.</p>
+    </div>
+  </div>
+</footer>

@@ -1,0 +1,16 @@
+{
+  "title": "Lavado de Alfombras",
+  "description": "Lavado profundo de alfombras y tapetes con equipo especializado. Eliminamos manchas, ácaros y malos olores.",
+  "icon": "🧹",
+  "price": 800,
+  "frequency": "quincenal",
+  "includes": [
+    "Aspirado profundo previo",
+    "Aplicación de shampoo especializado",
+    "Lavado con máquina de inyección-extracción",
+    "Tratamiento anti-ácaros",
+    "Eliminación de manchas difíciles",
+    "Secado y cepillado final"
+  ],
+  "duration": "2-3 horas"
+}
