@@ -1,0 +1,26 @@
+---
+import Foto from './Foto.astro';
+import { SERVICIOS, frecuencia, precio, ruta } from '../data/servicios';
+interface Props { titulo: string; intro: string; menos?: string }
+const { titulo, intro, menos } = Astro.props;
+// En la ficha de un servicio se muestran los tres siguientes; la lista completa va en el panel lateral.
+const i = SERVICIOS.findIndex((s) => s.slug === menos);
+const lista = menos ? [...SERVICIOS, ...SERVICIOS].slice(i + 1, i + 4) : SERVICIOS;
+---
+<section class="seccion" aria-labelledby="servicios">
+  <div class="ancho">
+    <div class="titulo"><h2 id="servicios">{titulo}</h2><p>{intro}</p></div>
+    <div class:list={["reticula", menos ? "reticula--media" : "reticula--ancha"]}>
+      {lista.map((s) => (
+        <article class="tarjeta">
+          <Foto foto={s.foto} tamanos="(min-width: 48rem) 440px, 38vw" decorativa />
+          <div class="tarjeta__t">
+            <h3><a href={ruta(s)}>{s.ancla}</a></h3>
+            <p>{s.texto}</p>
+            <p class="ficha"><strong>{precio(s.ficha)}</strong><span>{frecuencia(s.ficha)}</span><span>{s.ficha.duration.replace('-', ' a ')}</span></p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

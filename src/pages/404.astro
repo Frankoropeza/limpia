@@ -1,21 +1,12 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Hero from '@/components/Hero.astro';
+import Servicios from '@/components/Servicios.astro';
 ---
-
-<BaseLayout title="Página no encontrada" description="La página que buscas no existe.">
-  <section class="py-20 md:py-32 text-center">
-    <div class="max-w-2xl mx-auto px-4">
-      <span class="text-8xl mb-6 block">&#10024;</span>
-      <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 mb-4">404</h1>
-      <p class="text-xl text-gray-500 mb-8">
-        Esta página no existe, pero tu hogar sí puede estar impecable.
-      </p>
-      <a
-        href="/"
-        class="inline-flex items-center justify-center bg-primary text-white px-8 py-3.5 rounded-xl font-bold text-lg hover:bg-primary/90 transition-colors"
-      >
-        Volver al inicio
-      </a>
-    </div>
-  </section>
+<BaseLayout titulo="Página no encontrada · Limpia" descripcion="La página que buscas no existe o cambió de dirección. Aquí están los servicios de limpieza para casa y oficina, con precio de referencia y contacto." foto="limpieza-de-areas-comunes-oficina" noindex>
+  <Hero titulo="Página no encontrada" entrada="Esta página no existe, pero tu hogar sí puede estar impecable." foto="limpieza-de-areas-comunes-oficina">
+    <a class="btn" href="/">Limpieza profesional en CDMX</a>
+    <a class="btn btn--linea" href="/contacto/">Contacto y cotización</a>
+  </Hero>
+  <Servicios titulo="Servicios de limpieza" intro="Quizá buscabas uno de estos." />
 </BaseLayout>

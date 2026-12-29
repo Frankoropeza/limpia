@@ -1,0 +1,31 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Botones from '@/components/Botones.astro';
+import Hero from '@/components/Hero.astro';
+import Preguntas from '@/components/Preguntas.astro';
+import Servicios from '@/components/Servicios.astro';
+import Tabla from '@/components/Tabla.astro';
+import { SERVICIOS, frecuencia, precio } from '@/data/servicios';
+const FAQ = [
+  { q: '¿Los precios son finales?', a: 'Son de referencia. La cotización se ajusta al tamaño, el estado del lugar y la frecuencia.' },
+  { q: '¿Qué servicio va primero si pido varios?', a: 'Vidrios y alfombras antes de los pisos; la desinfección, al final, cuando todo está limpio.' },
+  { q: '¿Qué diferencia hay entre limpieza de casa y post-obra?', a: 'La primera mantiene un lugar habitado. La <a href="/servicios/limpieza-post-obra/">limpieza post-obra</a> retira polvo fino, pintura y cemento.' },
+  { q: '¿Conviene un servicio semanal o mensual?', a: 'Depende de cuántas personas usan el lugar. Baños y cocina piden atención semanal; vidrios y desinfección pueden ser mensuales.' },
+  { q: '¿Atienden a empresas?', a: 'Sí, con <a href="/servicios/limpieza-de-oficinas/">limpieza de oficinas</a>, desinfección y vidrios.' },
+  { q: '¿Qué hace más larga una visita?', a: 'La grasa vieja, el sarro, el desorden y el difícil acceso. Mencionarlos evita sorpresas.' },
+  { q: '¿Puedo cambiar la frecuencia después?', a: 'Sí. Avisa antes de la siguiente visita para reorganizar la agenda.' },
+  { q: '¿Llevan todo el equipo?', a: 'Sí. Hace falta agua, luz y un lugar donde vaciar las cubetas.' },
+];
+const filas = SERVICIOS.map((s) => [s.nombre, precio(s.ficha), frecuencia(s.ficha), s.ficha.duration.replace('-', ' a ')]);
+---
+<BaseLayout titulo="Servicios de limpieza · Precios y duración · Limpia" descripcion="Servicios de limpieza para casa, oficina, obra, alfombras y vidrios en CDMX. Compara precio de referencia, frecuencia y duración antes de pedir tu cotización." foto="productos-y-equipo-de-limpieza" migas={[{ texto: 'Servicios de limpieza' }]} preguntas={FAQ}>
+  <Hero titulo="Servicios de limpieza para casa y empresa" entrada="Compara alcance, precio de referencia y duración. En cada servicio verás qué incluye y cómo preparar el lugar." foto="productos-y-equipo-de-limpieza"><Botones /></Hero>
+  <Servicios titulo="Seis servicios de limpieza" intro="Se contratan por separado o en una misma visita." />
+  <section class="seccion seccion--suave" aria-labelledby="comparativa">
+    <div class="ancho">
+      <div class="titulo"><h2 id="comparativa">Comparativa de precios y duración</h2><p>Precios de referencia en pesos mexicanos. La cotización final depende de cada lugar.</p></div>
+      <Tabla titulo="Precio, frecuencia y duración por servicio" cab={['Servicio', 'Precio de referencia', 'Frecuencia', 'Duración']} filas={filas} />
+    </div>
+  </section>
+  <Preguntas titulo="Preguntas frecuentes sobre los servicios" lista={FAQ} />
+</BaseLayout>

@@ -1,71 +1,25 @@
 ---
-import BaseLayout from '../../layouts/BaseLayout.astro';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Foto from '@/components/Foto.astro';
+import Hero from '@/components/Hero.astro';
+import Servicios from '@/components/Servicios.astro';
 import { getCollection } from 'astro:content';
-
-const tips = (await getCollection('tips', ({ data }) => !data.draft))
-  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
-
-const categoryLabels: Record<string, string> = {
-  hogar: 'Hogar',
-  oficina: 'Oficina',
-  cocina: 'Cocina',
-  baño: 'Baño',
-  exterior: 'Exterior',
-};
+const tips = (await getCollection('tips', ({ data }) => !data.draft)).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
-
-<BaseLayout
-  title="Tips de Limpieza"
-  description="Consejos profesionales de limpieza para tu hogar y oficina. Aprende trucos, rutinas y técnicas de nuestros expertos."
->
-  <section class="py-12 md:py-16">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-12">
-        <span class="text-primary font-semibold text-sm uppercase tracking-wider">Blog</span>
-        <h1 class="mt-2 text-3xl md:text-4xl font-extrabold text-gray-900">
-          Tips de Limpieza
-        </h1>
-        <p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">
-          Consejos profesionales para mantener tus espacios impecables.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {tips.map((tip) => (
-          <a
-            href={`/tips/${tip.id}`}
-            class="group bg-white rounded-2xl border border-gray-100 p-6 hover:shadow-lg hover:border-primary/20 transition-all duration-300"
-          >
-            <div class="flex items-center gap-3 mb-3">
-              <span class="bg-primary/10 text-primary px-3 py-1 rounded-full text-xs font-semibold">
-                {categoryLabels[tip.data.category] || tip.data.category}
-              </span>
-              <time
-                datetime={tip.data.pubDate.toISOString()}
-                class="text-xs text-gray-400"
-              >
-                {tip.data.pubDate.toLocaleDateString('es-MX', {
-                  year: 'numeric',
-                  month: 'short',
-                  day: 'numeric',
-                })}
-              </time>
-            </div>
-            <h2 class="text-lg font-bold text-gray-900 group-hover:text-primary transition-colors mb-2">
-              {tip.data.title}
-            </h2>
-            <p class="text-gray-500 text-sm leading-relaxed">
-              {tip.data.description}
-            </p>
-          </a>
-        ))}
-      </div>
-
-      {tips.length === 0 && (
-        <p class="text-center text-gray-400 text-lg py-12">
-          Próximamente publicaremos tips de limpieza. ¡Regresa pronto!
-        </p>
-      )}
+<BaseLayout titulo="Tips de limpieza · Casa y oficina · Limpia" descripcion="Consejos profesionales de limpieza para tu hogar y oficina. Rutinas cortas, orden por espacio y productos que conviene usar por separado, explicados fácil." foto="rutina-de-limpieza-en-casa" migas={[{ texto: 'Tips de limpieza' }]}>
+  <Hero titulo="Tips de limpieza" entrada="Consejos profesionales para mantener tus espacios impecables, con trucos, rutinas y técnicas de nuestros expertos." foto="rutina-de-limpieza-en-casa">
+    <a class="btn" href="/servicios/">Servicios de limpieza</a>
+  </Hero>
+  <section class="seccion seccion--suave" aria-labelledby="articulos">
+    <div class="ancho">
+      <div class="titulo"><h2 id="articulos">Guías para tu casa y tu oficina</h2></div>
+      {tips.map((t) => (
+        <article class="tarjeta tarjeta--ancha">
+          <Foto foto={t.data.foto} tamanos="(min-width: 60rem) 560px, 100vw" decorativa />
+          <div class="tarjeta__t"><h3><a href={`/tips/${t.id}/`}>{t.data.title}</a></h3><p>{t.data.description}</p></div>
+        </article>
+      ))}
     </div>
   </section>
+  <Servicios titulo="Servicios de limpieza a domicilio" intro="Para lo que necesita más tiempo o equipo especial." />
 </BaseLayout>
