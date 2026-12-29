@@ -31,7 +31,7 @@ Mantener un hogar limpio no tiene que ser una tarea agotadora que consuma todo t
 
 ## 1. La regla de los 10 minutos diarios
 
-Dedica solo 10 minutos cada mañana a una tarea específica. Lunes: baños. Martes: cocina. Miércoles: pisos. Este enfoque evita la acumulación y hace que la limpieza sea manejable. Nuestro equipo profesional aplica este mismo principio en sus rutinas: consistencia supera intensidad.
+Dedica solo 10 minutos cada mañana a una tarea específica. Lunes: baños. Martes: cocina. Miércoles: pisos. Este enfoque evita la acumulación y hace que la limpieza sea manejable. Nuestro equipo profesional aplica este mismo principio en sus rutinas: la constancia importa más que la intensidad.
 
 ## 2. Limpia de arriba hacia abajo
 

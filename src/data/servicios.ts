@@ -82,7 +82,7 @@ export const SERVICIOS: Servicio[] = [
     entrada: 'El polvo de obra se mete en rieles, contactos y muebles. Se retira por capas, de lo seco a lo húmedo, para no rayar lo que acabas de instalar.',
     secciones: [
       { h: 'Cuándo agendarla', p: ['Cuando ya no quede nadie por cortar, lijar o pintar. Si falta un ajuste de carpintería, el polvo vuelve. Deja secar la pintura y las juntas el tiempo que indique quien las aplicó.'] },
-      { h: 'Por qué primero en seco', p: ['El polvo de cemento con agua se convierte en pasta y se pega. Primero se aspira y se sacude; después se trabajan manchas puntuales con el producto adecuado para cada material. Un ácido que quita cemento en un piso puede dañar otro.'] },
+      { h: 'Por qué primero en seco', p: ['El polvo de cemento con agua se convierte en pasta y se pega. Primero se aspira con filtro de alta eficiencia (HEPA), sin barrer ni sacudir, para no levantar polvo fino que se respira; después se trabajan manchas puntuales con el producto adecuado para cada material. Un ácido que quita cemento en un piso puede dañar otro.'] },
       { h: 'Qué revisar antes de la visita', p: ['Un recorrido con quien hizo la obra evita confusiones.'], li: ['Marca los rayones o golpes que ya existían.', 'Pide las instrucciones de cuidado de pisos y cubiertas.', 'Confirma que haya agua y luz.', 'Retira los escombros grandes: necesitan otro transporte.'] },
     ],
     tabla: { titulo: 'Restos de obra y cómo se tratan', cab: ['Resto', 'Dónde aparece', 'Primer paso'], filas: [
@@ -129,7 +129,7 @@ export const SERVICIOS: Servicio[] = [
     titulo: 'Lavado de alfombras · Inyección y extracción · Limpia',
     descripcion: 'Lavado de alfombras y tapetes por inyección y extracción: manchas, ácaros y malos olores. Qué telas revisar, cuánto tarda en secar y cómo mantenerlas.',
     h1: 'Lavado de alfombras y tapetes',
-    entrada: 'La máquina inyecta agua con shampoo y la extrae junto con la suciedad. Antes se revisa la fibra, porque no todas se lavan igual.',
+    entrada: 'La máquina inyecta agua con champú para alfombras y la extrae junto con la suciedad. Antes se revisa la fibra, porque no todas se lavan igual.',
     secciones: [
       { h: 'Primero, la fibra', p: ['Una alfombra sintética tolera bien la extracción. La lana pide menos agua y temperatura baja; el yute y la seda pueden encogerse o mancharse. Busca la etiqueta en el reverso o envía una foto de cerca.'] },
       { h: 'Manchas: cuanto antes, mejor', p: ['Absorbe el líquido con un trapo blanco, sin tallar. Tallar abre la fibra y extiende la mancha. No pongas cloro. Apunta qué se derramó y qué usaste: ese dato cambia el tratamiento.'] },

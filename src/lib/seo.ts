@@ -21,7 +21,7 @@ export function grafo(o: { url: string; titulo: string; descripcion: string; mig
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': ['HouseCleaning', 'Organization'], '@id': negocio, name: SITE.nombre, url: `${SITE.url}/`, description: SITE.descripcion, areaServed: zona,
+        '@type': 'LocalBusiness', '@id': negocio, name: SITE.nombre, url: `${SITE.url}/`, description: SITE.descripcion, areaServed: zona,
         hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Servicios de limpieza', itemListElement: SERVICIOS.map((s) => ({ '@type': 'Offer', itemOffered: { '@type': 'Service', name: s.nombre, url: SITE.url + ruta(s) } })) },
       },
       { '@type': 'WebSite', '@id': `${SITE.url}/#website`, name: SITE.nombre, url: `${SITE.url}/`, inLanguage: 'es-MX', publisher: { '@id': negocio } },
