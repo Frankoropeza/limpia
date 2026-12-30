@@ -18,7 +18,7 @@ const FAQ = [
 ];
 const filas = SERVICIOS.map((s) => [s.nombre, precio(s.ficha), frecuencia(s.ficha), s.ficha.duration.replace('-', ' a ')]);
 ---
-<BaseLayout titulo="Servicios de limpieza · Precios y duración · Limpia" descripcion="Servicios de limpieza para casa, oficina, obra, alfombras y vidrios en CDMX. Compara precio de referencia, frecuencia y duración antes de pedir tu cotización." foto="productos-y-equipo-de-limpieza" migas={[{ texto: 'Servicios de limpieza' }]} preguntas={FAQ}>
+<BaseLayout titulo="Servicios de limpieza para casa y empresa: precios | Limpia" descripcion="Servicios de limpieza para casa, oficina, obra, alfombras y vidrios en CDMX. Compara precio de referencia, frecuencia y duración antes de pedir tu cotización." foto="productos-y-equipo-de-limpieza" migas={[{ texto: 'Servicios de limpieza' }]} preguntas={FAQ}>
   <Hero titulo="Servicios de limpieza para casa y empresa" entrada="Compara alcance, precio de referencia y duración. En cada servicio verás qué incluye y cómo preparar el lugar." foto="productos-y-equipo-de-limpieza"><Botones /></Hero>
   <Servicios titulo="Seis servicios de limpieza" intro="Se contratan por separado o en una misma visita." />
   <section class="seccion seccion--suave" aria-labelledby="comparativa">

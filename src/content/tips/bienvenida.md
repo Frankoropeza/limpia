@@ -1,6 +1,6 @@
 ---
 title: "10 tips profesionales para mantener tu hogar limpio toda la semana"
-seo: "Rutina de limpieza en casa · 10 tips · Limpia"
+seo: "Rutina de limpieza de casa: 10 tips para la semana | Limpia"
 description: "Descubre los mejores consejos de nuestros expertos en limpieza para mantener tu casa impecable sin esfuerzo. Rutinas diarias que transformarán tu hogar."
 pubDate: 2026-03-01
 category: "hogar"

@@ -15,7 +15,7 @@ const { tip } = Astro.props;
 const { title, seo, description, pubDate, tags, foto, foto2, faq } = tip.data;
 const { Content } = await render(tip);
 ---
-<BaseLayout titulo={seo} descripcion={description} foto={foto} preguntas={faq} migas={[{ texto: 'Tips de limpieza', href: '/tips/' }, { texto: seo.split(' · ')[0] }]} articulo={{ titulo: title, descripcion: description, fecha: pubDate, autor: SITE.nombre }}>
+<BaseLayout titulo={seo} descripcion={description} foto={foto} preguntas={faq} migas={[{ texto: 'Tips de limpieza', href: '/tips/' }, { texto: seo.split(/ · | \| |: /)[0] }]} articulo={{ titulo: title, descripcion: description, fecha: pubDate, autor: SITE.nombre }}>
   <Hero titulo={title} entrada={description} foto={foto}><Botones /></Hero>
   <article class="seccion">
     <div class="ancho dos">

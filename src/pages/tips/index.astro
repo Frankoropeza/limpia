@@ -6,7 +6,7 @@ import Servicios from '@/components/Servicios.astro';
 import { getCollection } from 'astro:content';
 const tips = (await getCollection('tips', ({ data }) => !data.draft)).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 ---
-<BaseLayout titulo="Tips de limpieza · Casa y oficina · Limpia" descripcion="Consejos profesionales de limpieza para tu hogar y oficina. Rutinas cortas, orden por espacio y productos que conviene usar por separado, explicados fácil." foto="rutina-de-limpieza-en-casa" migas={[{ texto: 'Tips de limpieza' }]}>
+<BaseLayout titulo="Tips de limpieza para casa y oficina | Limpia" descripcion="Consejos profesionales de limpieza para tu hogar y oficina. Rutinas cortas, orden por espacio y productos que conviene usar por separado, explicados fácil." foto="rutina-de-limpieza-en-casa" migas={[{ texto: 'Tips de limpieza' }]}>
   <Hero titulo="Tips de limpieza" entrada="Consejos profesionales para mantener tus espacios impecables, con trucos, rutinas y técnicas de nuestros expertos." foto="rutina-de-limpieza-en-casa">
     <a class="btn" href="/servicios/">Servicios de limpieza</a>
   </Hero>

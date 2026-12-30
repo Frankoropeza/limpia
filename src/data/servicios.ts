@@ -26,7 +26,7 @@ const de = (ficha: Ficha, x: Omit<Servicio, 'nombre' | 'texto' | 'ficha'>): Serv
 export const SERVICIOS: Servicio[] = [
   de(hogar, {
     slug: 'limpieza-de-hogar', ancla: 'Limpieza de casas y departamentos', foto: 'limpieza-de-hogar-cocina', foto2: 'limpieza-de-recamara-cama',
-    titulo: 'Limpieza de casas · Servicio semanal en CDMX · Limpia',
+    titulo: 'Limpieza de casas y departamentos en CDMX | Limpia',
     descripcion: 'Limpieza de casas y departamentos en CDMX: recámaras, baños, cocina y áreas comunes. Consulta qué incluye, cuánto dura y cómo preparar tu casa.',
     h1: 'Limpieza de casas y departamentos',
     entrada: 'Recámaras, baños, cocina y áreas comunes en una sola visita. Tú decides qué va primero y qué no se toca.',
@@ -51,7 +51,7 @@ export const SERVICIOS: Servicio[] = [
   }),
   de(oficinas, {
     slug: 'limpieza-de-oficinas', ancla: 'Limpieza de oficinas y espacios de trabajo', foto: 'limpieza-de-oficinas-escritorios', foto2: 'limpieza-de-areas-comunes-oficina',
-    titulo: 'Limpieza de oficinas · Servicio semanal en CDMX · Limpia',
+    titulo: 'Servicio de limpieza de oficinas en CDMX | Limpia',
     descripcion: 'Limpieza de oficinas en CDMX: escritorios, baños, áreas comunes y vidrios interiores. Revisa qué incluye, qué horario conviene y qué datos dar al cotizar.',
     h1: 'Limpieza de oficinas y espacios de trabajo',
     entrada: 'Escritorios, baños y áreas comunes listos sin interrumpir a tu equipo. El horario y el alcance se acuerdan contigo.',
@@ -76,7 +76,7 @@ export const SERVICIOS: Servicio[] = [
   }),
   de(obra, {
     slug: 'limpieza-post-obra', ancla: 'Limpieza post-obra y de remodelación', foto: 'limpieza-post-obra-polvo-piso', foto2: 'limpieza-de-banos-regadera',
-    titulo: 'Limpieza post-obra · Remodelación en CDMX · Limpia',
+    titulo: 'Limpieza post-obra y de remodelación en CDMX | Limpia',
     descripcion: 'Limpieza post-obra en CDMX: polvo fino, restos de pintura y cemento, pisos y vidrios. Cuándo agendarla, qué revisar antes y qué información enviar.',
     h1: 'Limpieza post-obra para estrenar tu espacio',
     entrada: 'El polvo de obra se mete en rieles, contactos y muebles. Se retira por capas, de lo seco a lo húmedo, para no rayar lo que acabas de instalar.',
@@ -101,7 +101,7 @@ export const SERVICIOS: Servicio[] = [
   }),
   de(desinfeccion, {
     slug: 'desinfeccion-de-espacios', ancla: 'Desinfección de espacios cerrados', foto: 'desinfeccion-de-espacios-manijas', foto2: 'productos-y-equipo-de-limpieza',
-    titulo: 'Desinfección de espacios · Casa y oficina · Limpia',
+    titulo: 'Desinfección de casas y oficinas en CDMX | Limpia',
     descripcion: 'Desinfección de espacios en casa, oficina y comercio: diferencia con limpiar, preparación del lugar, tiempo de espera y lo que incluye el servicio mensual.',
     h1: 'Desinfección de espacios en casa, oficina y comercio',
     entrada: 'Primero se limpia y después se desinfecta. Con ese orden, el producto llega a la superficie y hace su trabajo.',
@@ -126,7 +126,7 @@ export const SERVICIOS: Servicio[] = [
   }),
   de(alfombras, {
     slug: 'lavado-de-alfombras', ancla: 'Lavado de alfombras y tapetes', foto: 'lavado-de-alfombras-extraccion', foto2: 'revision-de-limpieza-con-cliente',
-    titulo: 'Lavado de alfombras · Inyección y extracción · Limpia',
+    titulo: 'Lavado de alfombras y tapetes en CDMX | Limpia',
     descripcion: 'Lavado de alfombras y tapetes por inyección y extracción: manchas, ácaros y malos olores. Qué telas revisar, cuánto tarda en secar y cómo mantenerlas.',
     h1: 'Lavado de alfombras y tapetes',
     entrada: 'La máquina inyecta agua con champú para alfombras y la extrae junto con la suciedad. Antes se revisa la fibra, porque no todas se lavan igual.',
@@ -151,7 +151,7 @@ export const SERVICIOS: Servicio[] = [
   }),
   de(vidrios, {
     slug: 'limpieza-de-vidrios', ancla: 'Limpieza de vidrios, ventanas y cancelería', foto: 'limpieza-de-vidrios-ventana', foto2: 'limpieza-de-banos-regadera',
-    titulo: 'Limpieza de vidrios · Ventanas y fachadas · Limpia',
+    titulo: 'Limpieza de vidrios y ventanas en CDMX | Limpia',
     descripcion: 'Limpieza de vidrios en casas y edificios: ventanas, marcos, rieles y mosquiteros. Revisa qué incluye, qué pasa con el sarro y cómo se cotiza una fachada.',
     h1: 'Limpieza de vidrios, ventanas y cancelería',
     entrada: 'El vidrio, el marco, el riel y el mosquitero se limpian juntos. Si uno queda sucio, la siguiente lluvia lo reparte.',
