@@ -1,9 +1,11 @@
 ---
 import { CONTACT, LLAMAR, WHATSAPP } from '../config/site';
 import { SERVICIOS, ruta } from '../data/servicios';
-interface Props { menos?: string }
-const { menos } = Astro.props;
+import BannerLateral from './BannerLateral.astro';
+interface Props { menos?: string; banner?: boolean }
+const { menos, banner = true } = Astro.props;
 ---
+<div class="lado-col">
 <aside class="lado" aria-labelledby="lado-s">
   <h2 id="lado-s">Servicios de limpieza</h2>
   <ul>{SERVICIOS.filter((s) => s.slug !== menos).map((s) => <li><a href={ruta(s)}>{s.nombre}</a></li>)}</ul>
@@ -14,3 +16,5 @@ const { menos } = Astro.props;
     <li><a href="/tips/bienvenida/">Rutina para una casa limpia</a></li>
   </ul>
 </aside>
+{banner && <BannerLateral />}
+</div>

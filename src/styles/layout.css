@@ -146,7 +146,7 @@ a, button, summary, input { touch-action: manipulation; }
   .hero__in { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); }
   .cobertura { grid-template-columns: 1fr 1fr; }
   .dos { grid-template-columns: minmax(0, 1fr) 20rem; }
-  .dos .lado { position: sticky; top: 90px; }
+  .lado-col { position: sticky; bottom: 1.25rem; align-self: end; }
 }
 @media (max-width: 59.99rem) {
   .cab nav { display: none; }
@@ -164,7 +164,7 @@ a, button, summary, input { touch-action: manipulation; }
   .tarjeta img { height: 100%; aspect-ratio: auto; min-height: 9rem; }
   .tarjeta__t { padding: 0.9rem 1rem; }
 }
-@media print { .topbar, .cab, .migas, .pie, .acciones, .lado { display: none; } }
+@media print { .topbar, .cab, .migas, .pie, .acciones, .lado, .lado-col { display: none; } }
 
 /* Artículo destacado */
 @media (min-width: 48rem) { .tarjeta--ancha { display: grid; grid-template-columns: minmax(0, 34rem) 1fr; align-items: center; } .tarjeta--ancha .tarjeta__t { padding: 2rem; } }
